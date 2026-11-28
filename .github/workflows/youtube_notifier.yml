@@ -1,5 +1,6 @@
 name: YouTube Notifier (DFD Security)
 
+# Executa automaticamente a cada 10 minutos e também sob demanda
 on:
   schedule:
     - cron: '*/10 * * * *'
