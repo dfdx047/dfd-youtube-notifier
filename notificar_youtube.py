@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 DFD (dfdx047)
+
 import os
 import sys
 import xml.etree.ElementTree as ET
