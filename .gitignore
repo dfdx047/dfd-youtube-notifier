@@ -1,4 +1,14 @@
 .env
+.env.*
+!.env.example
+state.json
+state.json.tmp*
+*.lock
+logs/
+*.log
 __pycache__/
 *.pyc
 .venv/
+.pytest_cache/
+dfd-youtube-notifier.service
+dfd-youtube-notifier.timer
